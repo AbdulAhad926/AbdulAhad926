@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Abdul Ahad"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F7FF,50:7B2FF7,100:FF2E93&height=260&section=header&text=Abdul%20Ahad&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Developer%20%E2%80%A2%20Maker%20%E2%80%A2%20Builder%20of%20Cool%20Things&descAlignY=60&descSize=20" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=700&color=00F7FF&center=true&vCenter=true&width=800&height=60&lines=%F0%9F%9A%80+Welcome+to+my+GitHub+universe;%F0%9F%8C%90+Creator+of+Coding+With+Ahad;%F0%9F%A4%96+Building+a+Jarvis-style+AI+Assistant;%F0%9F%94%8C+Electronics+%26+Firmware+Tinkerer;%E2%9A%A1+Build+it.+Break+it.+Learn.+Repeat." alt="Typing SVG" />
 
@@ -21,7 +21,12 @@
 <h2 align="center">📟 My Dashboard</h2>
 
 <div align="center">
-<img src="assets/dashboard.svg" width="100%" alt="Dashboard overview"/>
+
+![Projects](https://img.shields.io/badge/PROJECTS-4+-00F7FF?style=for-the-badge&labelColor=0d1117)
+![Languages](https://img.shields.io/badge/LANGUAGES-4-7B2FF7?style=for-the-badge&labelColor=0d1117)
+![Website](https://img.shields.io/badge/WEBSITE-LIVE-22c55e?style=for-the-badge&labelColor=0d1117)
+![Learning](https://img.shields.io/badge/LEARNING-%E2%88%9E-FF2E93?style=for-the-badge&labelColor=0d1117)
+
 </div>
 
 ---
@@ -31,12 +36,10 @@
 <div align="center">
 
 <a href="https://codeingwithabdulahad.wuaze.com/">
-  <img src="assets/website.svg" width="100%" alt="Coding With Ahad website"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f1147,100:3b0a45&height=170&section=header&text=CODING%20WITH%20AHAD&fontSize=46&fontColor=00F7FF&animation=fadeIn&desc=codeingwithabdulahad.wuaze.com&descSize=18&descAlignY=72" width="100%"/>
 </a>
 
-<br/>
-
-**[🚀 Open the live website → codeingwithabdulahad.wuaze.com](https://codeingwithabdulahad.wuaze.com/)**
+**[🚀 Open the live website →](https://codeingwithabdulahad.wuaze.com/)**
 
 </div>
 
@@ -61,25 +64,17 @@ flowchart LR
 
 ## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="55%">
-
 ```python
 class AbdulAhad:
     location  = "Pakistan 🇵🇰"
     role      = "Developer · Maker · Learner"
     languages = ["PHP", "Python", "JavaScript", "C/C++"]
-    loves     = ["Web Dev", "AI Assistants",
-                 "Electronics", "Automation"]
+    loves     = ["Web Dev", "AI Assistants", "Electronics", "Automation"]
     motto     = "Build it. Break it. Learn. Repeat."
 
     def now(self):
         return "Shipping Coding With Ahad 🚀"
 ```
-
-</td>
-<td width="45%">
 
 - 🌐 Running **Coding With Ahad**
 - 🤖 Building **Jarvis** voice AI in Python
@@ -87,10 +82,6 @@ class AbdulAhad:
 - 🔌 Hacking on **hardware & firmware**
 - 📊 Making **Excel dashboards**
 - 🌱 Learning something new daily
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -116,48 +107,26 @@ class AbdulAhad:
 
 ## 🚀 Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Coding With Ahad
-Full website: secure login, user dashboard, Google sign-in & admin panel.
-`PHP` `MySQL` `JavaScript`
-**[Live →](https://codeingwithabdulahad.wuaze.com/)**
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 Jarvis AI Assistant
-Voice assistant that listens, understands and talks back.
-`Python` `SpeechRecognition` `TTS`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📡 Network Mapping App
-Mobile UI to visualize devices and network topology.
-`UI/UX` `Mobile`
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Sales Dashboard
-Excel dashboard: sales entry, wholesale/normal rates, auto invoice, customers.
-`Excel` `Automation`
-
-</td>
-</tr>
-</table>
+| Project | Description | Tech |
+|---|---|---|
+| 🌐 **[Coding With Ahad](https://codeingwithabdulahad.wuaze.com/)** | Full website: secure login, user dashboard, Google sign-in & admin panel | PHP · MySQL · JS |
+| 🤖 **Jarvis AI Assistant** | Voice assistant that listens, understands & talks back | Python |
+| 📡 **Network Mapping App** | Mobile UI to visualize devices and network topology | UI/UX |
+| 📊 **Sales Dashboard** | Excel dashboard: sales entry, wholesale/normal rates, auto invoice, customers | Excel |
 
 ---
 
 ## 🏆 Achievements
 
 <div align="center">
-<img src="assets/trophies.svg" width="100%" alt="Achievements"/>
+
+![Web Builder](https://img.shields.io/badge/%F0%9F%8C%90-Web_Builder-00F7FF?style=for-the-badge&labelColor=0d1117)
+![AI Tinkerer](https://img.shields.io/badge/%F0%9F%A4%96-AI_Tinkerer-7B2FF7?style=for-the-badge&labelColor=0d1117)
+![Auth Master](https://img.shields.io/badge/%F0%9F%94%91-Auth_Master-FF2E93?style=for-the-badge&labelColor=0d1117)
+![Hardware Hacker](https://img.shields.io/badge/%F0%9F%94%8C-Hardware_Hacker-22c55e?style=for-the-badge&labelColor=0d1117)
+![Excel Wizard](https://img.shields.io/badge/%F0%9F%93%8A-Excel_Wizard-f59e0b?style=for-the-badge&labelColor=0d1117)
+![Always Shipping](https://img.shields.io/badge/%F0%9F%9A%80-Always_Shipping-ef4444?style=for-the-badge&labelColor=0d1117)
+
 </div>
 
 ---
@@ -183,12 +152,6 @@ Excel dashboard: sales entry, wholesale/normal rates, auto invoice, customers.
 
 [![Website](https://img.shields.io/badge/Website-Coding_With_Ahad-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://codeingwithabdulahad.wuaze.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-AbdulAhad926-181717?style=for-the-badge&logo=github)](https://github.com/AbdulAhad926)
-
-<!-- Add your own links and uncomment
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR-ID)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/92XXXXXXXXXX)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
--->
 
 <br/>
 
