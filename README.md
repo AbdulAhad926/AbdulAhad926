@@ -36,8 +36,6 @@
 <div align="center">
 
 <a href="https://codeingwithabdulahad.wuaze.com/">
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0d1117,50:1f1147,100:3b0a45&height=150&section=header&text=CODING%20WITH%20AHAD&fontSize=44&fontColor=00F7FF&animation=twinkling&desc=%F0%9F%94%97%20codeingwithabdulahad.wuaze.com&descSize=18&descAlignY=72" width="100%"/>
-</a>
 
 <!-- Live screenshot of your website. If it shows blank or wrong, delete these 3 lines. -->
 <a href="https://codeingwithabdulahad.wuaze.com/">
