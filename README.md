@@ -39,7 +39,7 @@
 
 <!-- Live screenshot of your website. If it shows blank or wrong, delete these 3 lines. -->
 <a href="https://codeingwithabdulahad.wuaze.com/">
-<img src="https://image.thum.io/get/width/1200/crop/700/https://codeingwithabdulahad.wuaze.com/" width="85%" alt="Website preview"/>
+<img src="https://image.thum.io/get/width/1200/crop/700/https://codeingwithabdulahad.wuaze.com/" width="100%" alt="Website preview"/>
 </a>
 
 <br/><br/>
