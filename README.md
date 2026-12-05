@@ -1,6 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F7FF,50:7B2FF7,100:FF2E93&height=260&section=header&text=Abdul%20Ahad&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Developer%20%E2%80%A2%20Maker%20%E2%80%A2%20Builder%20of%20Cool%20Things&descAlignY=60&descSize=20" width="100%"/>
-
 <div align="center">
+
+<img src="assets/header.svg" width="100%" alt="Abdul Ahad"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=700&color=00F7FF&center=true&vCenter=true&width=800&height=60&lines=%F0%9F%9A%80+Welcome+to+my+GitHub+universe;%F0%9F%8C%90+Creator+of+Coding+With+Ahad;%F0%9F%A4%96+Building+a+Jarvis-style+AI+Assistant;%F0%9F%94%8C+Electronics+%26+Firmware+Tinkerer;%E2%9A%A1+Build+it.+Break+it.+Learn.+Repeat." alt="Typing SVG" />
 
@@ -12,8 +12,16 @@
 
 <br/>
 
-[![Visit My Website](https://img.shields.io/badge/%F0%9F%8C%90_VISIT_MY_WEBSITE-Coding_With_Ahad-7B2FF7?style=for-the-badge&labelColor=0d1117)](https://codeingwithahad.wuaze.com)
+[![Visit My Website](https://img.shields.io/badge/%F0%9F%8C%90_VISIT_MY_WEBSITE-Coding_With_Ahad-7B2FF7?style=for-the-badge&labelColor=0d1117)](https://codeingwithabdulahad.wuaze.com/)
 
+</div>
+
+---
+
+<h2 align="center">📟 My Dashboard</h2>
+
+<div align="center">
+<img src="assets/dashboard.svg" width="100%" alt="Dashboard overview"/>
 </div>
 
 ---
@@ -22,21 +30,21 @@
 
 <div align="center">
 
-<a href="https://codeingwithahad.wuaze.com">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f2937&height=140&section=header&text=CODING%20WITH%20AHAD&fontSize=44&fontColor=00F7FF&desc=codeingwithahad.wuaze.com&descSize=18&descAlignY=72" width="85%"/>
+<a href="https://codeingwithabdulahad.wuaze.com/">
+  <img src="assets/website.svg" width="100%" alt="Coding With Ahad website"/>
 </a>
 
-<!-- 📸 TIP: add a real screenshot of your site at assets/website.png, then uncomment the line below
-<a href="https://codeingwithahad.wuaze.com"><img src="assets/website.png" width="85%" alt="Coding With Ahad"/></a>
--->
+<br/>
+
+**[🚀 Open the live website → codeingwithabdulahad.wuaze.com](https://codeingwithabdulahad.wuaze.com/)**
 
 </div>
 
 <br/>
 
-| 🔐 Secure Login System | 👤 User Dashboard | 🔑 Google Login | 🛡️ Admin Panel |
+| 🔐 Secure Login | 👤 User Dashboard | 🔑 Google Login | 🛡️ Admin Panel |
 |:---:|:---:|:---:|:---:|
-| PHP-based signup & login with sessions | Personal space for every user | One-click sign-in with Google | Full control to manage users & content |
+| PHP signup & login with sessions | Personal space for every user | One-click sign-in with Google | Manage users & content |
 
 ```mermaid
 flowchart LR
@@ -48,12 +56,6 @@ flowchart LR
     F([🛡️ Admin]) --> G[⚙️ Admin Panel]
     G -.manages.-> E
 ```
-
-<div align="center">
-
-**[🚀 Open the live website →](https://codeingwithahad.wuaze.com)**
-
-</div>
 
 ---
 
@@ -121,7 +123,7 @@ class AbdulAhad:
 ### 🌐 Coding With Ahad
 Full website: secure login, user dashboard, Google sign-in & admin panel.
 `PHP` `MySQL` `JavaScript`
-**[Live →](https://codeingwithahad.wuaze.com)**
+**[Live →](https://codeingwithabdulahad.wuaze.com/)**
 
 </td>
 <td width="50%" valign="top">
@@ -152,6 +154,14 @@ Excel dashboard: sales entry, wholesale/normal rates, auto invoice, customers.
 
 ---
 
+## 🏆 Achievements
+
+<div align="center">
+<img src="assets/trophies.svg" width="100%" alt="Achievements"/>
+</div>
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -159,30 +169,9 @@ Excel dashboard: sales entry, wholesale/normal rates, auto invoice, customers.
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=AbdulAhad926&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulAhad926&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AbdulAhad926&theme=tokyonight&hide_border=true&background=0d1117" />
+<img src="https://streak-stats.demolab.com/?user=AbdulAhad926&theme=tokyonight&hide_border=true&background=0d1117" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdulAhad926&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=AbdulAhad926&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<!-- Needs the snake GitHub Action; remove this section if you skip it -->
-<img src="https://raw.githubusercontent.com/AbdulAhad926/AbdulAhad926/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
 
 </div>
 
@@ -192,7 +181,7 @@ Excel dashboard: sales entry, wholesale/normal rates, auto invoice, customers.
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-Coding_With_Ahad-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://codeingwithahad.wuaze.com)
+[![Website](https://img.shields.io/badge/Website-Coding_With_Ahad-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://codeingwithabdulahad.wuaze.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-AbdulAhad926-181717?style=for-the-badge&logo=github)](https://github.com/AbdulAhad926)
 
 <!-- Add your own links and uncomment
